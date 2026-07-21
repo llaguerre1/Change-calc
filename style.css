@@ -1,0 +1,92 @@
+#change-output {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    text-align: center;
+}
+
+#change-output p {
+    margin: 0;
+}
+
+h1, h2 {
+    text-align: center;
+}
+input {
+    display: block;
+    margin: 10px auto;
+}
+#calculator-inputs {
+    text-align: center;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+}
+body {
+    background-color: #e8f4f8;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+h1 {
+    color: #1d3557;
+    font-size: 36px;
+    margin-top: 30px;
+}
+
+/* Input boxes */
+input {
+    width: 200px;
+    padding: 10px;
+    margin: 10px auto;
+    display: block;
+    text-align: center;
+    font-size: 16px;
+    border: 2px solid #457b9d;
+    border-radius: 5px;
+}
+
+/* Labels */
+label {
+    color: #333;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Button */
+button {
+    background-color: #457b9d;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #1d3557;
+}
+
+/* Output section */
+#change-output {
+    background-color: white;
+    width: 70%;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #457b9d;
+}
+
+#change-output p {
+    display: inline;
+    margin: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #1d3557;
